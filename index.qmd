@@ -1,6 +1,8 @@
 ---
 title: "Homophony"
 pagetitle: "Homophony"
+image: imgs/logo/share.jpg
+image-alt: "HOMOPHONY in graffiti letters standing in a painted landscape, with two characters leaning on them"
 body-classes: hp-home
 page-layout: full
 toc: false
@@ -24,7 +26,26 @@ listing:
 ---
 
 ::: {.hp-hero}
-![](imgs/homophony_banner_short.jpg){.hp-banner fig-alt="HOMOPHONY"}
+```{=html}
+<h1 class="visually-hidden">Homophony</h1>
+<div class="hp-stage">
+  <video id="hp-loop" class="hp-loop" muted loop playsinline preload="metadata" poster="imgs/logo/hero.jpg" width="1920" height="634" aria-label="HOMOPHONY in graffiti letters standing in a painted landscape. The Commuter leans on the H, Magic Bear leans on the Y, and small characters walk past.">
+    <source src="imgs/logo/hero-small.mp4" type="video/mp4" media="(max-width: 700px)">
+    <source src="imgs/logo/hero.mp4" type="video/mp4">
+  </video>
+  <button id="hp-pause" class="hp-pause" type="button" aria-label="Play animation"><i class="bi bi-play-fill" aria-hidden="true"></i></button>
+</div>
+<script>
+(() => {
+  const v = document.getElementById('hp-loop'), b = document.getElementById('hp-pause'), i = b.firstElementChild;
+  const show = () => { i.className = 'bi bi-' + (v.paused ? 'play' : 'pause') + '-fill'; b.setAttribute('aria-label', v.paused ? 'Play animation' : 'Pause animation'); };
+  v.addEventListener('play', show); v.addEventListener('pause', show);
+  b.addEventListener('click', () => v.paused ? v.play() : v.pause());
+  // People who ask their device for less motion get the still picture until they press play
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(show);
+})();
+</script>
+```
 
 ::: {.hp-tagline}
 Music and notes by Matt Crump. Synths, piano, drum machines, samples, and other things.

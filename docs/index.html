@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./imgs/logo/icon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
@@ -176,11 +177,13 @@ window.Quarto = {
 <link rel="stylesheet" href="themes/layout.css">
 <meta property="og:title" content="Homophony">
 <meta property="og:description" content="Music and notes by Homophony">
-<meta property="og:image" content="https://homophony.quest/music/imgs/BT_cover.jpg">
+<meta property="og:image" content="https://homophony.quest/imgs/logo/share.jpg">
 <meta property="og:site_name" content="Homophony">
+<meta property="og:image:alt" content="HOMOPHONY in graffiti letters standing in a painted landscape, with two characters leaning on them">
 <meta name="twitter:title" content="Homophony">
 <meta name="twitter:description" content="Music and notes by Homophony">
-<meta name="twitter:image" content="https://homophony.quest/music/imgs/BT_cover.jpg">
+<meta name="twitter:image" content="https://homophony.quest/imgs/logo/share.jpg">
+<meta name="twitter:image:alt" content="HOMOPHONY in graffiti letters standing in a painted landscape, with two characters leaning on them">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -191,8 +194,9 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Homophony</span>
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./imgs/logo/wordmark.png" alt="Homophony" class="navbar-logo light-content">
+    <img src="./imgs/logo/wordmark.png" alt="Homophony" class="navbar-logo dark-content">
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -270,7 +274,24 @@ window.Quarto = {
 
 
 <div class="hp-hero">
-<p><img src="imgs/homophony_banner_short.jpg" class="hp-banner img-fluid" alt="HOMOPHONY"></p>
+<h1 class="visually-hidden">Homophony</h1>
+<div class="hp-stage">
+  <video id="hp-loop" class="hp-loop" muted="" loop="" playsinline="" preload="metadata" poster="imgs/logo/hero.jpg" width="1920" height="634" aria-label="HOMOPHONY in graffiti letters standing in a painted landscape. The Commuter leans on the H, Magic Bear leans on the Y, and small characters walk past.">
+    <source src="imgs/logo/hero-small.mp4" type="video/mp4" media="(max-width: 700px)">
+    <source src="imgs/logo/hero.mp4" type="video/mp4">
+  </video>
+  <button id="hp-pause" class="hp-pause" type="button" aria-label="Play animation"><i class="bi bi-play-fill" aria-hidden="true"></i></button>
+</div>
+<script>
+(() => {
+  const v = document.getElementById('hp-loop'), b = document.getElementById('hp-pause'), i = b.firstElementChild;
+  const show = () => { i.className = 'bi bi-' + (v.paused ? 'play' : 'pause') + '-fill'; b.setAttribute('aria-label', v.paused ? 'Play animation' : 'Pause animation'); };
+  v.addEventListener('play', show); v.addEventListener('pause', show);
+  b.addEventListener('click', () => v.paused ? v.play() : v.pause());
+  // People who ask their device for less motion get the still picture until they press play
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(show);
+})();
+</script>
 <div class="hp-tagline">
 <p>Music and notes by Matt Crump. Synths, piano, drum machines, samples, and other things.</p>
 </div>

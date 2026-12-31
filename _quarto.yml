@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - imgs/logo/*
   preview:
     port: 4200
 
@@ -11,7 +13,12 @@ website:
   open-graph: true
   site-url: "https://homophony.quest"
   description: "Music and notes by Homophony"
+  favicon: imgs/logo/icon.png
+  image: imgs/logo/share.jpg
   navbar:
+    title: false
+    logo: imgs/logo/wordmark.png
+    logo-alt: "Homophony"
     left:
       - href: index.qmd
         text: Albums

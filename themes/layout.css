@@ -2,7 +2,7 @@
 
 /* ---------- Home hero ---------- */
 .hp-hero {
-  margin: 1.5rem 0 3rem;
+  margin: 0 0 3rem;
 }
 
 .hp-hero .hp-banner,
@@ -18,6 +18,48 @@
 .hp-hero p {
   margin: 0;
   max-width: none;
+}
+
+/* The logo scene runs edge to edge under the menu and fades into the page */
+.hp-home #quarto-content { overflow-x: clip; }
+.hp-home #quarto-document-content { margin-top: 0; padding-top: 0; }
+
+.hp-stage {
+  position: relative;
+  width: calc(100vw + 2px);
+  margin-inline: calc(50% - 50vw - 1px);
+}
+
+.hp-loop {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1920 / 634;
+  -webkit-mask-image: linear-gradient(#000 82%, transparent);
+  mask-image: linear-gradient(#000 82%, transparent);
+}
+
+.hp-pause {
+  position: absolute;
+  right: 1rem;
+  bottom: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(13, 10, 19, 0.6);
+  opacity: 0.75;
+}
+
+.hp-pause:hover,
+.hp-pause:focus-visible { opacity: 1; }
+
+.navbar .navbar-logo {
+  max-height: 38px;
+  width: auto;
 }
 
 .hp-tagline {
@@ -86,6 +128,8 @@ main li,
 }
 
 @media (max-width: 575.98px) {
+  .hp-pause { right: 0.5rem; bottom: -2.25rem; }
+  .navbar .navbar-logo { max-height: 32px; }
   .hp-tagline { font-size: 1.05rem; }
   .hp-section { margin-bottom: 3rem; }
 }
