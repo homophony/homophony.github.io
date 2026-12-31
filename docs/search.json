@@ -956,7 +956,7 @@
     "href": "index.html#albums",
     "title": "Homophony",
     "section": "Albums",
-    "text": "Albums\n\n\n\n\n\n\n\n\n\n\nEcphorizer\n\n\n**NEW RELEASE 2025: mixture of synths, piano, bass, guitar, drum machines, and samples, and other things.\n\n\n\n\n\n\n\n\n\n\n\n\nBasement Tapes 1\n\n\nSynth explorations\n\n\n\n\n\n\n\n\n\n\n\n\nRS\n\n\n2nd album, Fall 2020. Tasting notes: Synthpop, less vocoder\n\n\n\n\n\n\n\n\n\n\n\n\nVO\n\n\n1st album, Fall 2020. Tasting notes: Synthpop, lots of vocoder\n\n\n\n\n\n\n\n\n\n\n\n\nPossibly some new stuff\n\n\nSometimes sharing newer things here\n\n\n\n\n\nNo matching items"
+    "text": "Albums\n\n\n\n\n\n\n\n\n\n\nEndless Acid: the Shmups soundtrack\n\n\nGame soundtrack, 2026. Tasting notes: acid, squelchy, never ends\n\n\n\n\n\n\n\n\n\n\n\n\nEcphorizer\n\n\n**NEW RELEASE 2025: mixture of synths, piano, bass, guitar, drum machines, and samples, and other things.\n\n\n\n\n\n\n\n\n\n\n\n\nBasement Tapes 1\n\n\nSynth explorations\n\n\n\n\n\n\n\n\n\n\n\n\nRS\n\n\n2nd album, Fall 2020. Tasting notes: Synthpop, less vocoder\n\n\n\n\n\n\n\n\n\n\n\n\nVO\n\n\n1st album, Fall 2020. Tasting notes: Synthpop, lots of vocoder\n\n\n\n\n\n\n\n\n\n\n\n\nPossibly some new stuff\n\n\nSometimes sharing newer things here\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html#latest-from-the-wall-of-notes",
@@ -1846,5 +1846,40 @@
     "title": "Week of 1/21 - 1/27 daily practice post",
     "section": "1/27",
     "text": "1/27\nThinking more about symmetry, scales, chords and the circle of fifths.\n\nStarted on C.\n\nadd G and F, the next notes going clock-wise or anti-clockwise\n\nThis creates Csus, F (add 9), Gsus7 (without the iii or V)\n\nadd D and Bb\n\nscale = C D F G Bb (a 5 note scale)\n\nadd A and Eb\n\nscale = C D Eb F G A Bb (7 note scale) Ends up as Bb major (2 fifths down from C)\n\nadd E and Ab\n\nscale = C D Eb E F G Ab A Bb (9 note scale)\nmessed about with building chords here\nChords with C (F Bb Eb Ab) are built off the anti-clockwise circle of fifths\nChords with C (G D A E) are built off the clockwise circle"
+  },
+  {
+    "objectID": "music/Shmups.html",
+    "href": "music/Shmups.html",
+    "title": "Endless Acid: the Shmups soundtrack",
+    "section": "",
+    "text": "Five and a half minutes, just as the game’s groove box played it. It moves through three grooves and never stops between them.\n\n\n\nThree grooves I gave five stars, a minute each:\npepper-saffron-85\n\n\nonyx-lantern-59\n\n\nbasalt-basalt-59"
+  },
+  {
+    "objectID": "music/Shmups.html#listen",
+    "href": "music/Shmups.html#listen",
+    "title": "Endless Acid: the Shmups soundtrack",
+    "section": "",
+    "text": "Five and a half minutes, just as the game’s groove box played it. It moves through three grooves and never stops between them.\n\n\n\nThree grooves I gave five stars, a minute each:\npepper-saffron-85\n\n\nonyx-lantern-59\n\n\nbasalt-basalt-59"
+  },
+  {
+    "objectID": "music/Shmups.html#concept",
+    "href": "music/Shmups.html#concept",
+    "title": "Endless Acid: the Shmups soundtrack",
+    "section": "Concept",
+    "text": "Concept\nShmups is an iPhone game I made. There are no recorded songs in it. The phone writes the soundtrack and plays it while you play the game, and it keeps going for as long as you do.\nIt isn’t an album, or maybe it is one that doesn’t end."
+  },
+  {
+    "objectID": "music/Shmups.html#what-went-into-it",
+    "href": "music/Shmups.html#what-went-into-it",
+    "title": "Endless Acid: the Shmups soundtrack",
+    "section": "What went into it",
+    "text": "What went into it\nRating. I listened to 1,559 short pieces and rated each from one to five stars. They covered dub, synthwave, trance, house, acid and a lot in between. 31 of them got five stars. The first versions of the game played whole songs, chiptune and synthwave mostly. Then I took them all out and went with acid.\nA groove box. Every groove grows from a seed, a name like onyx-lantern-59. The seed decides the bass line, the bass sound, the drums, the key, and sometimes a pad or a second voice. My ratings load the dice, so it leans toward what I like and still surprises me.\nNever stopping. A groove plays for a minute or two. Then one of seventeen kinds of transition carries it into the next one: a filter closing, a bass swap, a build and a drop.\nSynths. The sounds come from SynthLand, a set of software synths, drum machines and effects I’ve been building. Every note is played live on the phone.\nThe game. The music follows what happens in the game. Parts come in as things heat up, and the big moments land on a drop."
+  },
+  {
+    "objectID": "music/Shmups.html#whats-next",
+    "href": "music/Shmups.html#whats-next",
+    "title": "Endless Acid: the Shmups soundtrack",
+    "section": "What’s next",
+    "text": "What’s next\nI’m still developing the process, under the name Endless Acid. More to say about that later."
   }
 ]

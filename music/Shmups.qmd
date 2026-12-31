@@ -1,0 +1,65 @@
+---
+title: "Endless Acid: the Shmups soundtrack"
+image: imgs/Shmups.jpg
+image-alt: "ENDLESS ACID in block letters built from white cubes. The bottom of ACID breaks into loose cubes, drawn down toward one glowing square"
+description: "Game soundtrack, 2026. Tasting notes: acid, squelchy, never ends"
+about:
+  template: trestles
+  image: imgs/Shmups.jpg
+  links:
+    - icon: apple
+      text: Shmups on the App Store
+      href: https://apps.apple.com/app/id6849884118
+    - icon: globe
+      text: Shmups website
+      href: https://shmups.megazine.org/soundtrack
+
+order: 0
+toc: false
+resources:
+  - "shmups/*.mp3"
+---
+
+## Listen
+
+Five and a half minutes, just as the game's groove box played it. It moves through three grooves and never stops between them.
+
+<audio controls preload="none" style="width:100%;max-width:660px" src="shmups/endless-acid.mp3"></audio>
+
+<br>
+
+Three grooves I gave five stars, a minute each:
+
+*pepper-saffron-85*
+
+<audio controls preload="none" style="width:100%;max-width:660px" src="shmups/pepper-saffron-85.mp3"></audio>
+
+*onyx-lantern-59*
+
+<audio controls preload="none" style="width:100%;max-width:660px" src="shmups/onyx-lantern-59.mp3"></audio>
+
+*basalt-basalt-59*
+
+<audio controls preload="none" style="width:100%;max-width:660px" src="shmups/basalt-basalt-59.mp3"></audio>
+
+## Concept
+
+Shmups is an iPhone game I made. There are no recorded songs in it. The phone writes the soundtrack and plays it while you play the game, and it keeps going for as long as you do.
+
+It isn't an album, or maybe it is one that doesn't end.
+
+## What went into it
+
+**Rating.** I listened to 1,559 short pieces and rated each from one to five stars. They covered dub, synthwave, trance, house, acid and a lot in between. 31 of them got five stars. The first versions of the game played whole songs, chiptune and synthwave mostly. Then I took them all out and went with acid.
+
+**A groove box.** Every groove grows from a seed, a name like *onyx-lantern-59*. The seed decides the bass line, the bass sound, the drums, the key, and sometimes a pad or a second voice. My ratings load the dice, so it leans toward what I like and still surprises me.
+
+**Never stopping.** A groove plays for a minute or two. Then one of seventeen kinds of transition carries it into the next one: a filter closing, a bass swap, a build and a drop.
+
+**Synths.** The sounds come from SynthLand, a set of software synths, drum machines and effects I've been building. Every note is played live on the phone.
+
+**The game.** The music follows what happens in the game. Parts come in as things heat up, and the big moments land on a drop.
+
+## What's next
+
+I'm still developing the process, under the name Endless Acid. More to say about that later.
