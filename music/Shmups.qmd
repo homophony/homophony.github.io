@@ -54,7 +54,7 @@ It isn't an album, or maybe it is one that doesn't end.
 
 **A groove box.** Every groove grows from a seed, a name like *onyx-lantern-59*. The seed decides the bass line, the bass sound, the drums, the key, and sometimes a pad or a second voice. My ratings load the dice, so it leans toward what I like and still surprises me.
 
-**Never stopping.** A groove plays for a minute or two. Then one of seventeen kinds of transition carries it into the next one: a filter closing, a bass swap, a build and a drop.
+**Never stopping.** A groove plays for a minute or two. Then a transition drawn from a pool carries it into the next one: a filter closing, a bass swap, a build and a drop.
 
 **Synths.** The sounds come from SynthLand, a set of software synths, drum machines and effects I've been building. Every note is played live on the phone.
 
